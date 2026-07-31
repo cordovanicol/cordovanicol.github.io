@@ -1,0 +1,328 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para Rodrigo No pierdas la Cabeza</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- MÚSICA -->
+    <audio id="musica" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <button id="botonMusica" class="boton-musica" onclick="controlarMusica()">
+    🎵 Activar música
+</button>
+
+  
+
+
+    <!-- CORAZONES -->
+    <div id="corazones"></div>
+
+
+    <!-- PORTADA -->
+    <section class="inicio">
+
+        <div class="estrellas"></div>
+
+        <div class="contenido-inicio">
+
+            <p class="pequeno">
+                ✨ Hoy es un día muy especial ✨
+            </p>
+
+            <h1>
+                Para ti,
+                <span>Rodrigo</span>
+            </h1>
+
+            <p class="frase-inicio">
+                Porque hay personas que llegan a nuestra vida
+                y dejan una huella que nunca se borra...
+                asi que sigue sonriendo que si se puede..
+            </p>
+
+            <button class="boton-principal" onclick="comenzarHistoria()">
+                💌 Tengo una sorpresa para ti
+            </button>
+
+        </div>
+
+        <div class="scroll">
+            ↓ Desliza para descubrir ↓
+        </div>
+
+    </section>
+
+
+    <!-- MENSAJE -->
+    <section class="mensaje">
+
+        <div class="contenedor">
+
+            <p class="subtitulo">
+                Para ti que aveces eres frio pero se que en el fondo tiene un buen corazon 
+            </p>
+
+            <h2>
+                Feliz cumpleaños, Rodrigo Gustavo Calle Condori
+            </h2>
+
+            <div class="linea"></div>
+
+            <p class="texto">
+                Hoy quiero tomarme un momento para desearte algo más
+                que un simple "feliz cumpleaños" 
+                si no tambien hoy es el dia en que naciste y viniste a este mundo 
+                con un proposito no te rindas ay momentos felicez y tristes pero lo importante es 
+                saber levantarse y continuar aun que la vida nos trate como mrd de valientes es seguir
+                 y avanzar apesar de las dificultades si algun momento necesitas ayuda no dudes en decirme.
+            </p>
+
+            <p class="texto">
+                Quiero desearte una vida llena de momentos bonitos,
+                sueños cumplidos, personas que te quieran de verdad
+                y razones para sonreír cada día.
+            </p>
+
+            <p class="texto">
+                Espero que este nuevo año de tu vida te regale
+                todo aquello que tu corazón desea.
+            </p>
+
+            <p class="firma">
+                Con mucho cariño ✨
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOTOS -->
+    <section class="galeria">
+
+        <div class="contenedor">
+
+            <p class="subtitulo">
+                Algunos recuerdos
+            </p>
+
+            <h2>
+                Momentos que merecen quedarse para siempre 📸
+            </h2>
+
+            <div class="fotos">
+
+                <div class="foto">
+                    <img src="imagen 1.jpeg">
+                    <div class="texto-foto">
+                        Un momento especial ✨
+                    </div>
+                </div>
+
+                <div class="foto">
+                    <img src="imagen 2.png">
+                    <div class="texto-foto">
+                        Un recuerdo bonito ✨
+                    </div>
+                </div>
+
+                <div class="foto">
+                    <img src="imagen 3.jpeg">
+                    <div class="texto-foto">
+                        Para recordar siempre ✨
+                    </div>
+                </div>
+
+                <div class="foto">
+                    <img src="imagen 4.jpeg">
+                    <div class="texto-foto">
+                        Un momento inolvidable ✨
+                    </div>
+                </div>
+
+                <div class="foto foto-grande">
+                    <img src="imagen 5.jpeg">
+                    <div class="texto-foto">
+                        Un momento inolvidable ✨
+                    </div>
+                </div>
+
+                <div class="foto">
+                    <img src="imagen 6.jpeg">
+                    <div class="texto-foto">
+                        Un momento inolvidable ✨
+                    </div>
+                </div>
+
+                <div class="foto">
+                    <img src="imagen 7.jpeg">
+                    <div class="texto-foto">
+                        Un momento inolvidable ✨
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARTA -->
+    <section class="carta-seccion">
+
+        <div class="carta">
+
+            <div class="sobre">
+                💌
+            </div>
+
+            <p class="subtitulo">
+                Una pequeña carta para ti
+            </p>
+
+            <h2>
+                Rodrigo...
+            </h2>
+
+            <p>
+                Quizás no existen suficientes palabras para explicar
+                lo especial que puede llegar a ser una persona.
+            </p>
+
+            <p>
+                Pero hoy quiero que sepas que me alegra mucho
+                haber coincidido contigo en esta vida.
+            </p>
+
+            <p>
+                Gracias por cada sonrisa, cada conversación,
+                cada momento y cada recuerdo.
+            </p>
+
+            <p>
+                No sé qué nos depare el futuro,
+                pero siempre voy a guardar con cariño
+                los momentos bonitos que compartimos.
+            </p>
+
+            <p class="destacado">
+                En un mundo de locos, tener sentido no tiene sentido
+                
+            </p>
+
+            <p class="firma">
+                Feliz cumpleaños, Rodrigo.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- VIDEO -->
+    <section class="video-seccion">
+
+        <div class="contenedor">
+
+            <p class="subtitulo">
+                Un pequeño recuerdo 🎥
+            </p>
+
+            <h2>
+                Porque algunos momentos hablan por sí solos
+            </h2>
+
+            <div class="video-container">
+
+                <video controls>
+                    <source src="Feliz cumpleaños.mp4" type="video/mp4">
+                    Tu navegador no puede reproducir este video.
+                </video>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SORPRESA -->
+    <section class="sorpresa">
+
+        <div class="contenedor">
+
+            <p class="subtitulo">
+                Antes de terminar...
+            </p>
+
+            <h2>
+                Tengo algo más para ti 🎁
+            </h2>
+
+            <p>
+                Hay una última sorpresa esperando por ti.
+            </p>
+
+            <button class="regalo" onclick="abrirRegalo()">
+                🎁
+            </button>
+
+            <div id="mensajeFinal" class="mensaje-final">
+
+                <h2>
+                    ¡Feliz cumpleaños, Rodrigo! 
+                </h2>
+
+                <p>
+                    Que nunca te falten motivos para sonreír,
+                    sueños por cumplir y personas que te quieran
+                    con todo el corazón.
+                </p>
+
+                <div class="corazon-grande">
+                    
+                </div>
+
+                <p class="final">
+                    Gracias por existir.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- PIE -->
+    <footer>
+
+        <p>
+            Hecho con ❤️ especialmente para Rodrigo
+        </p>
+
+        <p>
+            ✨ Feliz cumpleaños 27 ✨
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

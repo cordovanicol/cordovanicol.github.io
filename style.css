@@ -1,0 +1,644 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #08000f;
+    color: white;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BOTÓN DE MÚSICA
+========================= */
+
+.boton-musica {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    color: white;
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+
+    padding: 12px 20px;
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.boton-musica:hover {
+    transform: scale(1.1);
+}
+
+
+/* =========================
+   PANTALLA DE INICIO
+========================= */
+
+.inicio {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    position: relative;
+
+    background: radial-gradient(
+        circle at center,
+        #5b164f,
+        #210b2d 40%,
+        #08000f 80%
+    );
+}
+
+.contenido-inicio {
+    max-width: 800px;
+    padding: 30px;
+
+    animation: aparecer 2s ease;
+}
+
+.pequeno {
+    font-size: 16px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(70px, 10vw, 140px);
+    font-weight: 700;
+}
+
+/* Nombre Rodrigo */
+
+h1 span {
+    display: block;
+
+    background: linear-gradient(
+        45deg,
+        #ff8fab,
+        #ffd6e0,
+        #ff4d8d
+    );
+
+    /* Propiedad estándar */
+    background-clip: text;
+
+    /* Compatibilidad con Chrome y Edge */
+    -webkit-background-clip: text;
+
+    /* Texto transparente */
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================
+   FRASE DE INICIO
+========================= */
+
+.frase-inicio {
+    font-size: 18px;
+    line-height: 1.8;
+
+    max-width: 600px;
+
+    margin: 30px auto;
+}
+
+
+/* =========================
+   BOTÓN PRINCIPAL
+========================= */
+
+.boton-principal {
+    padding: 16px 35px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(
+        45deg,
+        #ff4081,
+        #c2185b
+    );
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 30px rgba(255, 0, 100, 0.3);
+
+    transition: transform 0.3s ease;
+}
+
+.boton-principal:hover {
+    transform: translateY(-5px) scale(1.05);
+}
+
+
+/* =========================
+   TEXTO DESLIZAR
+========================= */
+
+.scroll {
+    position: absolute;
+    bottom: 30px;
+    opacity: 0.7;
+}
+
+
+/* =========================
+   SECCIONES
+========================= */
+
+section {
+    padding: 100px 20px;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #ff8fab;
+
+    letter-spacing: 3px;
+
+    text-transform: uppercase;
+
+    font-size: 13px;
+
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 55px;
+
+    margin-bottom: 30px;
+}
+
+.texto {
+    max-width: 700px;
+
+    margin: 20px auto;
+
+    line-height: 2;
+
+    color: #ddd;
+}
+
+.linea {
+    width: 80px;
+    height: 3px;
+
+    background: #ff4081;
+
+    margin: 20px auto 40px;
+}
+
+.firma {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 35px;
+
+    color: #ff8fab;
+
+    margin-top: 40px;
+}
+
+
+/* =========================
+   GALERÍA
+========================= */
+
+.galeria {
+    background: #100018;
+}
+
+.fotos {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+
+    gap: 25px;
+
+    margin-top: 50px;
+}
+
+
+/* FOTO NORMAL */
+
+.foto {
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    aspect-ratio: 3 / 4;
+
+    background: #250c2e;
+}
+
+
+/* IMÁGENES */
+
+.foto img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.6s ease;
+}
+
+
+/* EFECTO AL PASAR EL MOUSE */
+
+.foto:hover img {
+    transform: scale(1.1);
+}
+
+
+/* TEXTO SOBRE LA FOTO */
+
+.texto-foto {
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    padding: 30px 15px 20px;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.8)
+    );
+
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 24px;
+}
+
+
+/* =========================
+   FOTO GRANDE
+========================= */
+
+.foto-grande {
+    grid-column: span 2;
+
+    aspect-ratio: 16 / 9;
+}
+
+
+/* =========================
+   CARTA
+========================= */
+
+.carta-seccion {
+    background: linear-gradient(
+        rgba(20, 0, 25, 0.9),
+        rgba(20, 0, 25, 0.9)
+    );
+}
+
+.carta {
+    max-width: 700px;
+
+    margin: auto;
+
+    padding: 60px 50px;
+
+    background: rgba(255, 255, 255, 0.06);
+
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 30px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    text-align: center;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.3);
+}
+
+.sobre {
+    font-size: 60px;
+
+    margin-bottom: 20px;
+}
+
+.carta p {
+    color: #ddd;
+
+    line-height: 2;
+
+    margin: 20px 0;
+}
+
+.destacado {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 30px;
+
+    color: #ff8fab !important;
+}
+
+
+/* =========================
+   VIDEO
+========================= */
+
+.video-seccion {
+    background: #08000f;
+}
+
+.video-container {
+    max-width: 800px;
+
+    margin: 40px auto;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 20px 80px rgba(0, 0, 0, 0.5);
+}
+
+video {
+    width: 100%;
+
+    display: block;
+}
+
+
+/* =========================
+   SECCIÓN SORPRESA
+========================= */
+
+.sorpresa {
+    text-align: center;
+
+    background: radial-gradient(
+        circle,
+        #42113d,
+        #08000f
+    );
+}
+
+
+/* REGALO */
+
+.regalo {
+    font-size: 100px;
+
+    background: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    transition: transform 0.4s;
+
+    animation: flotar 2s infinite;
+}
+
+.regalo:hover {
+    transform: scale(1.2);
+}
+
+
+/* MENSAJE FINAL */
+
+.mensaje-final {
+    display: none;
+
+    max-width: 700px;
+
+    margin: 50px auto 0;
+
+    animation: aparecer 1s ease;
+}
+
+.mensaje-final.activo {
+    display: block;
+}
+
+.mensaje-final p {
+    line-height: 2;
+
+    color: #ddd;
+}
+
+
+/* CORAZÓN GRANDE */
+
+.corazon-grande {
+    font-size: 80px;
+
+    margin: 30px;
+
+    animation: latido 1s infinite;
+}
+
+
+/* TEXTO FINAL */
+
+.final {
+    font-family: 'Dancing Script', cursive;
+
+    font-size: 35px !important;
+
+    color: #ff8fab !important;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 50px 20px;
+
+    text-align: center;
+
+    background: #050008;
+
+    color: #aaa;
+
+    line-height: 2;
+}
+
+
+/* =========================
+   ANIMACIONES
+========================= */
+
+@keyframes aparecer {
+
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+@keyframes flotar {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+}
+
+
+@keyframes latido {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+}
+
+
+/* =========================
+   CORAZONES FLOTANTES
+========================= */
+
+.corazon {
+    position: fixed;
+
+    bottom: -20px;
+
+    font-size: 20px;
+
+    animation:
+        subir 6s linear forwards;
+
+    pointer-events: none;
+
+    z-index: 999;
+}
+
+
+@keyframes subir {
+
+    0% {
+        transform:
+            translateY(0)
+            rotate(0deg);
+
+        opacity: 1;
+    }
+
+    100% {
+        transform:
+            translateY(-110vh)
+            rotate(360deg);
+
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================
+   DISEÑO PARA CELULAR
+========================= */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 70px;
+    }
+
+    h2 {
+        font-size: 42px;
+    }
+
+    .carta {
+        padding: 40px 25px;
+    }
+
+    .frase-inicio {
+        font-size: 16px;
+    }
+
+    section {
+        padding: 80px 15px;
+    }
+
+    /* En celular la foto grande ocupa todo el ancho */
+
+    .foto-grande {
+        grid-column: 1 / -1;
+
+        aspect-ratio: 16 / 9;
+    }
+
+    .boton-musica {
+        top: 15px;
+        right: 15px;
+
+        padding: 10px 15px;
+    }
+
+}
